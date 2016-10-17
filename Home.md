@@ -32,5 +32,7 @@ One of the following two options may be given. If omitted, the default option is
 
 **log**: The program will output log-based messages, displaying the success/error of a post or asset download or upload.
 
+This application utilizes log4j. A log of the program's output will be saved in a text file located in the directory. Every log contains a time stamp, a log message, and the class and line number which it came from.
+
 # Program Maintenance
 Maintenance for this program will mainly include the services that are used. The downloaded locations of the files (URLs) are inserted into the database for every file. However, a service may change the way a file (that they host) is pointed to. The file locations already listed in the database must then be changed, and the method for storing new file locations must be updated. Also, there is a possibility that space limitations may be met for the different services used, although unlikely. If this problem occurs, then that specific service plan must be upgraded or an alternative solution must be found.
